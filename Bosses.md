@@ -1,0 +1,64 @@
+**Language:** **English** | [Русский](Боссы)
+
+> [!NOTE]
+> This page is a work in progress - information and tables will be updated as new releases come out.
+
+## Health
+
+### Boss HP Multiplier Table
+| Difficulty | Multiplier |
+| :--- | ---: |
+| Dose | `x1.25` |
+| Spike | `x1.5` |
+| Overdose | `x1.8` |
+
+## Speed
+
+Boss movement speed is generally left unchanged so as not to break vanilla attack patterns. However, all bosses that fire projectiles do so faster.
+
+### Projectile Velocity Table
+| Difficulty | Multiplier |
+| :--- | ---: |
+| Dose | `x1.0` |
+| Spike | `x1.2` |
+| Overdose | `x1.35` |
+
+# Boss Mechanic Reworks
+
+## The Destroyer
+
+**1. Overdose:** do you think hardmode mods make The Destroyer bigger or smaller? Wrong answer. It has become a very small and thin, yet fast worm. It features an increased number of segments to compensate for its size, along with faster lasers and highly accurate Probes.
+
+**2. Spike:** reduced in size. Has increased speed, more segments, faster lasers, and faster Probes.
+
+## The Twins
+
+### Retinazer
+
+**1. Overdose:** Increased laser velocity in both phases; fires faster and with greater accuracy.
+
+**2. Spike:** Increased laser velocity in both phases; fires faster.
+
+### Spazmatism
+
+**1. Overdose:** Increased flame velocity in both phases. Fires much faster and more accurately. Projectiles can travel in waves toward the player. In Phase 2, its cursed flame stream is tripled in length, unleashed in a 3-way fan spread covering half the screen.
+
+**2. Spike:** Increased flame velocity in both phases. Fires faster. Projectiles can travel in slight waves toward the player. In Phase 2, its cursed flame stream is doubled in length.
+
+## Skeletron Prime
+
+**1. Overdose:** Turns into a 6-armed terrorist. Increased laser and bomb velocity as well as accuracy. Both extra limbs are chosen randomly, but cannot be duplicates. Pray that it's not a laser and a cannon. While spinning, it whirls all of its limbs around itself, making this phase significantly harder.
+
+**2. Spike:** Has 1 additional limb. Increased laser and bomb velocity. The additional limb and its side are chosen randomly.
+
+## Plantera
+
+**1. Overdose:** in the first phase, the bulb moves 30% faster, and 45% faster in the second. Hooks re-latch 55% faster. Fires a spread of three pink poison seeds with predictive aim and increased velocity during the first phase. In the second phase, summons 6 additional tentacles that orbit the bulb, forming a dense shield.
+
+**2. Spike:** in the first phase, the bulb moves 15% faster, and 25% faster in the second. Hooks re-latch 30% faster. Fires a spread of three regular seeds during the first phase. In the second phase, summons 3 additional tentacles that orbit the bulb, forming a shield.
+
+## Moon Lord
+
+**1. Overdose:** Increased velocity of all projectiles. Defeating him becomes a true quest. Fires rapidly, unpredictably, and accurately. The Phantasmal Deathray deals lethal one-shot damage and sweeps twice as fast. Launches 30 enhanced bouncy (lunar) boulders from his chest after every Phantasmal Deathray. Every projectile becomes fast and accurate.
+
+**2. Spike:** Increased velocity of all projectiles. Fires rapidly, unpredictably, and accurately. The Phantasmal Deathray deals lethal one-shot damage and sweeps faster.
