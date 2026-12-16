@@ -57,6 +57,12 @@ Boss movement speed is generally left unchanged so as not to break vanilla attac
 
 **2. Spike:** in the first phase, the bulb moves 15% faster, and 25% faster in the second. Hooks re-latch 30% faster. Fires a spread of three regular seeds during the first phase. In the second phase, summons 3 additional tentacles that orbit the bulb, forming a shield.
 
+## Golem
+
+**1. Overdose:** body and fists move noticeably faster with shorter attack cooldowns. In phase 1, periodically performs a clap with both fists aimed ahead, releasing 6 fireballs and a flare on impact (canceled if either fist dies). In phase 2, the detached head drops temple spiky balls more often, spins a laser cross, and occasionally links the body and head with a scorching beam across the arena. Noticeably harder than vanilla.
+
+**2. Spike:** body and fists are faster with slightly longer cooldowns than on Overdose. In phase 1, performs a fist clap releasing 4 fireballs (canceled if either fist dies). In phase 2, the detached head drops spiky balls less frequently, spins the laser cross slower, and activates the body-head beam link more rarely.
+
 ## ⭐️ Lunatic Cultist
 > One of the most beautiful and interesting mechanics. Worth seeing.
 
