@@ -57,6 +57,12 @@ Boss movement speed is generally left unchanged so as not to break vanilla attac
 
 **2. Spike:** in the first phase, the bulb moves 15% faster, and 25% faster in the second. Hooks re-latch 30% faster. Fires a spread of three regular seeds during the first phase. In the second phase, summons 3 additional tentacles that orbit the bulb, forming a shield.
 
+## ⭐️ Lunatic Cultist
+
+**1. Overdose:** casts spells noticeably faster, leaving almost no breathing room between attacks. During the ritual, instead of the usual circle, he triggers a Limbo-style shuffle: 6 cultists appear in a 2×3 grid, the real one briefly flashes with a golden flare, and all six take on an identical appearance before swapping places along arcs 6 times. Once they stop, you have ~3.3 seconds to strike the real one — if you guess wrong or ignore the choice, the fake releases fireballs and a Phantasm Dragon (or an Ancient Vision if a dragon is already alive) is summoned. At the end of the phase, two phantoms from the edge of the arena launch deadly dark orbs regardless of whether the choice was right or wrong.
+
+**2. Spike:** faster spellcasting and a lighter version of the Limbo ritual with 5 copies in the grid, 4 swaps along arcs, and the same ~3.3 seconds to spot the real cultist. Guessing wrong or letting the timer expire also summons a dragon (or an Ancient Vision), and long-range dark orbs fire once the ritual finishes.
+
 ## Moon Lord
 
 **1. Overdose:** Increased velocity of all projectiles. Defeating him becomes a true quest. Fires rapidly, unpredictably, and accurately. The Phantasmal Deathray deals lethal one-shot damage and sweeps twice as fast. Launches 30 enhanced bouncy (lunar) boulders from his chest after every Phantasmal Deathray. Every projectile becomes fast and accurate.
