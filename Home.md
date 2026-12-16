@@ -26,6 +26,7 @@
    - [The Twins](Bosses)
    - [Skeletron Prime](Bosses)
    - [Plantera](Bosses)
+   - [Cultist](Bosses)
    - [Moon Lord](Bosses)
 
 ---
