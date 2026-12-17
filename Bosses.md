@@ -47,9 +47,9 @@ Boss movement speed is generally left unchanged so as not to break vanilla attac
 
 ## Skeletron Prime
 
-1. **Overdose:** Turns into a 6-armed terrorist. Increased laser and bomb velocity as well as accuracy. One extra limb is always a custom **Bouncy Boulder Cannon** placed on the opposite side of the vanilla cannon that fires fast bouncy boulders instead of bombs. The second extra limb is chosen randomly. While spinning, it whirls all of its limbs around itself, making this phase significantly harder.
+**1. Overdose:** Turns into a 6-armed terrorist. Increased laser and bomb velocity as well as accuracy. One extra limb is always a custom **Bouncy Boulder Cannon** placed on the opposite side of the vanilla cannon that fires fast bouncy boulders instead of bombs. The second extra limb is chosen randomly. While spinning, it whirls all of its limbs around itself, making this phase significantly harder.
 
-2. **Spike:** Has 1 additional limb - the custom **Bouncy Boulder Cannon** placed on the opposite side of the vanilla cannon. Increased laser and bomb velocity.
+**2. Spike:** Has 1 additional limb - the custom **Bouncy Boulder Cannon** placed on the opposite side of the vanilla cannon. Increased laser and bomb velocity.
 
 ## Plantera
 
