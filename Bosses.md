@@ -25,6 +25,12 @@ Boss movement speed is generally left unchanged so as not to break vanilla attac
 
 # Boss Mechanic Reworks
 
+## Eye of Cthulhu
+
+**1. Overdose:** In Phase 2, breathes a dense stream of regular fire between dashes (similar to Spazmatism) that inflicts On Fire!. The stream is faster, longer, and used more frequently than on Spike. Not heavialy buffed due to early-game progression.
+
+**2. Spike:** In Phase 2, breathes a short stream of regular fire between dashes that inflicts On Fire! Not heavialy buffed due to early-game progression.
+
 ## The Destroyer
 
 **1. Overdose:** do you think hardmode mods make The Destroyer bigger or smaller? Wrong answer. It has become a very small and thin, yet fast worm. It features an increased number of segments to compensate for its size, along with faster lasers and highly accurate Probes.
@@ -32,6 +38,8 @@ Boss movement speed is generally left unchanged so as not to break vanilla attac
 **2. Spike:** reduced in size. Has increased speed, more segments, faster lasers, and faster Probes.
 
 ## The Twins
+
+* **General (Overdose):** if either Twin enters Phase 2, the other is forced into Phase 2 as well, regardless of its remaining HP.
 
 ### Retinazer
 
@@ -41,9 +49,9 @@ Boss movement speed is generally left unchanged so as not to break vanilla attac
 
 ### Spazmatism
 
-**1. Overdose:** Increased flame velocity in both phases. Fires much faster and more accurately. Projectiles can travel in waves toward the player. In Phase 2, its cursed flame stream is tripled in length, unleashed in a 3-way fan spread covering half the screen.
+**1. Overdose:** Increased flame velocity in both phases. Fires much faster and more accurately. Projectiles can travel in waves toward the player. In Phase 2, its cursed flame stream has increased range and is unleashed in a 3-way fan spread.
 
-**2. Spike:** Increased flame velocity in both phases. Fires faster. Projectiles can travel in slight waves toward the player. In Phase 2, its cursed flame stream is doubled in length.
+**2. Spike:** Increased flame velocity in both phases. Fires faster. Projectiles can travel in slight waves toward the player. In Phase 2, its cursed flame stream has increased range.
 
 ## Skeletron Prime
 
