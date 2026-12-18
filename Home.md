@@ -23,6 +23,7 @@
    - [Healing potions](Potions)
 8. [Bosses](Bosses)
    - [Eye of Cthulhu](Bosses)
+   - [Brain of Cthulhu](Bosses)
    - [Стена Плоти](Bosses)
    - [The Destroyer](Bosses)
    - [The Twins](Bosses)

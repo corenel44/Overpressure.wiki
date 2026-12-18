@@ -31,6 +31,12 @@ Boss movement speed is generally left unchanged so as not to break vanilla attac
 
 **2. Spike:** In Phase 2, breathes a short stream of regular fire between dashes that inflicts On Fire! Not heavialy buffed due to early-game progression.
 
+## Brain of Cthulhu
+
+**1. Overdose:** in the first phase, Creepers have significantly increased HP and periodically assemble into three formations - a wall, a shrinking ring, and a charging wedge - linked by pulsing crimson synapse threads. Killing a Creeper snaps adjacent threads and opens a gap. In the second phase, summons immortal phantom Creepers (no contact damage) that weave threads into a rotating cross or moving gates with a central gap. Periodically gains temporary knockback immunity and releases a ring of crimson pulse orbs.
+
+**2. Spike:** in the first phase, Creepers have increased HP and assemble into crimson-threaded formations less frequently. In the second phase, summons phantom Creepers with threads and periodically fires a ring of crimson pulse orbs with temporary knockback immunity, featuring fewer orbs and a more forgiving pace.
+
 ## Wall of Flesh
 
 **1. Overdose:** clears all non-boss mobs in the Underworld upon spawning. Only Fire Imps (max 9) with indestructible fireballs can spawn during the fight, just like on GetFixedBoi. The Hungry are much smarter, faster, and way more aggressive. A **Heat Front** (glowing vertical line) moves ahead of the Wall - running past it quickly builds up Heat stacks (kills regen and inflicts fire), which reset at 66% and 33% HP if you stay inside the safe zone. Periodically (disabled below 22% HP), both eyes flash for 5 seconds before a long, fast dash. Right after the dash, a vertical laser spawns ahead and quickly sweeps back toward the Wall to force you closer (The Hungry pull back during the laser).
