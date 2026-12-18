@@ -31,6 +31,12 @@ Boss movement speed is generally left unchanged so as not to break vanilla attac
 
 **2. Spike:** In Phase 2, breathes a short stream of regular fire between dashes that inflicts On Fire! Not heavialy buffed due to early-game progression.
 
+## Wall of Flesh
+
+**1. Overdose:** clears all non-boss mobs in the Underworld upon spawning. Only Fire Imps (max 9) with indestructible fireballs can spawn during the fight, just like on GetFixedBoi. The Hungry are much smarter, faster, and way more aggressive. A **Heat Front** (glowing vertical line) moves ahead of the Wall - running past it quickly builds up Heat stacks (kills regen and inflicts fire), which reset at 66% and 33% HP if you stay inside the safe zone. Periodically (disabled below 22% HP), both eyes flash for 5 seconds before a long, fast dash. Right after the dash, a vertical laser spawns ahead and quickly sweeps back toward the Wall to force you closer (The Hungry pull back during the laser).
+
+**2. Spike:** same mechanics, but milder - max 7 Fire Imps, slower and less frequent dashes, slower and weaker laser, plus a slightly wider Heat Front zone with slower heat buildup.
+
 ## The Destroyer
 
 **1. Overdose:** do you think hardmode mods make The Destroyer bigger or smaller? Wrong answer. It has become a very small and thin, yet fast worm. It features an increased number of segments to compensate for its size, along with faster lasers and highly accurate Probes.
